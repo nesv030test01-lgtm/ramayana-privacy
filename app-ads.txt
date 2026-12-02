@@ -1,3 +1,4 @@
+google.com, pub-5661541282974414, DIRECT, f08c47fec0942fa0
 indexexchange.com, 214183, RESELLER, 50b1c356f2c5c8fc
 playwire.com, 1018531, RESELLER
 pubnative.net, 1009458, RESELLER, d641df8625486a7b
